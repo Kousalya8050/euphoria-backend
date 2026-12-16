@@ -133,6 +133,9 @@ app.use("/api/users", userRoutes);
 const adminRoutes = require("./routes/adminRoutes");
 app.use("/api/admin", adminRoutes);
 
+const therapistRoutes = require("./routes/therapistRoutes");
+app.use("/api/therapists", therapistRoutes);
+
 
 // sitemap api:
 
