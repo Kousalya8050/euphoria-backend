@@ -101,6 +101,10 @@ const db = mysql
 
 console.log("MySQL Pool Created Successfully");
 
+// Share the database pool and file storage client with route controllers.
+app.set("db", db);
+app.set("s3", s3);
+
 // ========== Multer Upload Config ==========
 // const storage = multer.diskStorage({
 //   destination: (req, file, cb) => cb(null, "uploads/"),
